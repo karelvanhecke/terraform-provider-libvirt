@@ -1,4 +1,4 @@
-module github.com/dmacvicar/terraform-provider-libvirt/v2
+module github.com/karelvanhecke/terraform-provider-libvirt/v2
 
 go 1.27
 

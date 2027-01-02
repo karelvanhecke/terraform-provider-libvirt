@@ -3,7 +3,7 @@ package policy
 import (
 	"testing"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/generator"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/generator"
 )
 
 func TestApplyFieldPoliciesMarksTopLevelIdentityComputed(t *testing.T) {

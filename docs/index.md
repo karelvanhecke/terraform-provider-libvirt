@@ -22,7 +22,7 @@ providing fine-grained control over all libvirt features.
 terraform {
   required_providers {
     libvirt = {
-      source = "dmacvicar/libvirt"
+      source = "karelvanhecke/libvirt"
     }
   }
 }

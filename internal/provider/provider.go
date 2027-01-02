@@ -4,7 +4,7 @@ import (
 	"context"
 	"os"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/libvirt"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/libvirt"
 	"github.com/hashicorp/terraform-plugin-framework/datasource"
 	"github.com/hashicorp/terraform-plugin-framework/provider"
 	"github.com/hashicorp/terraform-plugin-framework/provider/schema"

@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-This project is a complete v2 rewrite of the Terraform provider for libvirt to replace https://github.com/dmacvicar/terraform-provider-libvirt.
+This project is a complete v2 rewrite of the Terraform provider for libvirt to replace https://github.com/karelvanhecke/terraform-provider-libvirt.
 
 ## Core Principles
 
@@ -33,7 +33,7 @@ When deciding what to implement next, follow this priority order:
 ### Priority 1: Pure Libvirt Features from Old Provider
 **These are the highest priority features to implement.**
 
-- Features that existed in the old provider (github.com/dmacvicar/terraform-provider-libvirt)
+- Features that existed in the old provider (github.com/karelvanhecke/terraform-provider-libvirt)
 - AND are part of native libvirt functionality
 - NOT provider-specific additions or conveniences
 

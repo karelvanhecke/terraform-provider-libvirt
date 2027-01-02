@@ -1,6 +1,6 @@
 package policy
 
-import "github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/generator"
+import "github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/generator"
 
 type fieldPolicy func(*generator.FieldIR)
 

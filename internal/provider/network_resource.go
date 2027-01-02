@@ -6,8 +6,8 @@ import (
 	"strings"
 
 	golibvirt "github.com/digitalocean/go-libvirt"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/generated"
-	libvirtclient "github.com/dmacvicar/terraform-provider-libvirt/v2/internal/libvirt"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/generated"
+	libvirtclient "github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/libvirt"
 	"github.com/hashicorp/terraform-plugin-framework/path"
 	"github.com/hashicorp/terraform-plugin-framework/resource"
 	"github.com/hashicorp/terraform-plugin-framework/resource/schema"

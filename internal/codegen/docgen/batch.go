@@ -7,11 +7,11 @@ import (
 	"reflect"
 	"sort"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docindex"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docregistry"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/generator"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/parser"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/util/stringutil"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docindex"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docregistry"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/generator"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/parser"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/util/stringutil"
 	"libvirt.org/go/libvirtxml"
 )
 

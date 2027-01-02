@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docindex"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docindex"
 )
 
 var (
