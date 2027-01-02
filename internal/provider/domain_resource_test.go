@@ -10,7 +10,7 @@ import (
 	"time"
 
 	golibvirt "github.com/digitalocean/go-libvirt"
-	libvirtclient "github.com/dmacvicar/terraform-provider-libvirt/v2/internal/libvirt"
+	libvirtclient "github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/libvirt"
 	"github.com/hashicorp/terraform-plugin-testing/helper/resource"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 )

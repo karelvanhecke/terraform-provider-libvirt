@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/generator"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/util/stringutil"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/generator"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/util/stringutil"
 )
 
 // LibvirtXMLReflector analyzes libvirtxml structs using reflection.

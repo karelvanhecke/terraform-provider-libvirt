@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/generator"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/generator"
 )
 
 // detectValueWithUnitPattern checks if a struct follows the "chardata with attributes" pattern.

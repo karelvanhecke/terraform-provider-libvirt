@@ -4,7 +4,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docindex"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docindex"
 )
 
 // enrichReferenceHints attaches docindex-based reference hints to every field in the batch.

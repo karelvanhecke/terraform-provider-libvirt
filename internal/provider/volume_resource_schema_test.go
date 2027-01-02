@@ -6,7 +6,7 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/generated"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/generated"
 	"github.com/hashicorp/terraform-plugin-framework/resource"
 	"github.com/hashicorp/terraform-plugin-framework/resource/schema"
 )

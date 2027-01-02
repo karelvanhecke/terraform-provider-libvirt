@@ -8,9 +8,9 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docgen"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docindex"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/docregistry"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docgen"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docindex"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/docregistry"
 )
 
 var (

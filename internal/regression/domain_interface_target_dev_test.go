@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/generated"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/generated"
 	"github.com/hashicorp/terraform-plugin-framework/types"
 	"libvirt.org/go/libvirtxml"
 )

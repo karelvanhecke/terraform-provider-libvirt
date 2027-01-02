@@ -1,10 +1,10 @@
 # Terraform provider for libvirt
 
-![Build and Test](https://github.com/dmacvicar/terraform-provider-libvirt/actions/workflows/test.yml/badge.svg)
+![Build and Test](https://github.com/karelvanhecke/terraform-provider-libvirt/actions/workflows/test.yml/badge.svg)
 
 This provider allows managing libvirt resources (virtual machines, storage pools, networks) using Terraform. It communicates with libvirt using its API to define, configure, and manage virtualization resources.
 
-This is a complete rewrite of the legacy provider. The legacy provider (v0.8.x and earlier) is maintained in the [v0.8 branch](https://github.com/dmacvicar/terraform-provider-libvirt/tree/v0.8). Starting from v0.9.0, all releases will be based on this new rewrite.
+This is a complete rewrite of the legacy provider. The legacy provider (v0.8.x and earlier) is maintained in the [v0.8 branch](https://github.com/karelvanhecke/terraform-provider-libvirt/tree/v0.8). Starting from v0.9.0, all releases will be based on this new rewrite.
 
 ## Goals
 
@@ -31,7 +31,7 @@ Everything exposed in these resources maps directly to the corresponding libvirt
 terraform {
   required_providers {
     libvirt = {
-      source = "dmacvicar/libvirt"
+      source = "karelvanhecke/libvirt"
     }
   }
 }
@@ -87,7 +87,7 @@ See the [examples](./examples) directory for more usage examples.
 
 ## Documentation
 
-You can find an overview of the XML <-> HCL mapping and the resource schema in the documentation hosted at the [Terraform registry](https://registry.terraform.io/providers/dmacvicar/libvirt/latest/docs) and [OpenTofu registry](https://search.opentofu.org/provider/dmacvicar/libvirt/latest).
+You can find an overview of the XML <-> HCL mapping and the resource schema in the documentation hosted at the [Terraform registry](https://registry.terraform.io/providers/karelvanhecke/libvirt/latest/docs) and [OpenTofu registry](https://search.opentofu.org/provider/karelvanhecke/libvirt/latest).
 
 For non-released versions, see [XML <-> HCL mapping](docs/schema-mapping.md) and for an overview of the HCL to XML mapping patterns and [the documentation source](docs/index.md).
 
@@ -150,7 +150,7 @@ See [codegen documentation](internal/codegen/README.md) for architecture and for
 ### Building and running the provider from source
 
 ```bash
-git clone https://github.com/dmacvicar/terraform-provider-libvirt
+git clone https://github.com/karelvanhecke/terraform-provider-libvirt
 cd terraform-provider-libvirt
 make build
 ```
@@ -161,14 +161,14 @@ To install the provider locally:
 make install
 ```
 
-This installs to `~/.terraform.d/plugins/registry.terraform.io/dmacvicar/libvirt/dev/linux_amd64/`
+This installs to `~/.terraform.d/plugins/registry.terraform.io/karelvanhecke/libvirt/dev/linux_amd64/`
 
 Then override the provider like this in `$HOME/.terraformrc`:
 
 ```hcl
 provider_installation {
     dev_overrides {
-      "registry.terraform.io/dmacvicar/libvirt" = "/home/duncan/src/terraform-provider-libvirt"
+      "registry.terraform.io/karelvanhecke/libvirt" = "/home/duncan/src/terraform-provider-libvirt"
     }
 
     # For all other providers, install them directly from their origin provider
@@ -291,7 +291,7 @@ resource "libvirt_volume" "ubuntu" {
 
 ### Opening issues
 
-Issues should be open for clearly actionable bugs. For getting help on your stack not working, please [use the discussions first](https://github.com/dmacvicar/terraform-provider-libvirt/discussions/categories/q-a).
+Issues should be open for clearly actionable bugs. For getting help on your stack not working, please [use the discussions first](https://github.com/karelvanhecke/terraform-provider-libvirt/discussions/categories/q-a).
 
 ### Pull Requests
 

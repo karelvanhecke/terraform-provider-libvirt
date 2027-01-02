@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/codegen/generator"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/codegen/generator"
 	"gopkg.in/yaml.v3"
 )
 

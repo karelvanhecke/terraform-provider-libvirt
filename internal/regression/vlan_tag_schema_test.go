@@ -3,7 +3,7 @@ package regression
 import (
 	"testing"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/generated"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/generated"
 	"github.com/hashicorp/terraform-plugin-framework/resource/schema"
 )
 

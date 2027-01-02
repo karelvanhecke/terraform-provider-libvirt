@@ -6,7 +6,7 @@ import (
 	"flag"
 	"log"
 
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/provider"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/provider"
 	"github.com/hashicorp/terraform-plugin-framework/providerserver"
 )
 
@@ -20,7 +20,7 @@ func main() {
 	flag.Parse()
 
 	opts := providerserver.ServeOpts{
-		Address: "registry.terraform.io/dmacvicar/libvirt",
+		Address: "registry.terraform.io/karelvanhecke/libvirt",
 		Debug:   debug,
 	}
 

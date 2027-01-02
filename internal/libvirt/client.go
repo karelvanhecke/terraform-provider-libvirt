@@ -9,7 +9,7 @@ import (
 	"strings"
 
 	"github.com/digitalocean/go-libvirt"
-	"github.com/dmacvicar/terraform-provider-libvirt/v2/internal/libvirt/dialers"
+	"github.com/karelvanhecke/terraform-provider-libvirt/v2/internal/libvirt/dialers"
 	"github.com/hashicorp/terraform-plugin-log/tflog"
 )
 

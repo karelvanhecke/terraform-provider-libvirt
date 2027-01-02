@@ -33,9 +33,9 @@ build: generate ## Build the provider binary
 
 install: build ## Install the provider to local Terraform plugin directory
 	@echo "Installing to local Terraform plugin directory..."
-	@mkdir -p ~/.terraform.d/plugins/registry.terraform.io/dmacvicar/libvirt/$(VERSION)/linux_amd64/
-	@cp terraform-provider-libvirt ~/.terraform.d/plugins/registry.terraform.io/dmacvicar/libvirt/$(VERSION)/linux_amd64/
-	@echo "Installed to ~/.terraform.d/plugins/registry.terraform.io/dmacvicar/libvirt/$(VERSION)/linux_amd64/"
+	@mkdir -p ~/.terraform.d/plugins/registry.terraform.io/karelvanhecke/libvirt/$(VERSION)/linux_amd64/
+	@cp terraform-provider-libvirt ~/.terraform.d/plugins/registry.terraform.io/karelvanhecke/libvirt/$(VERSION)/linux_amd64/
+	@echo "Installed to ~/.terraform.d/plugins/registry.terraform.io/karelvanhecke/libvirt/$(VERSION)/linux_amd64/"
 
 test: generate ## Run unit tests
 	@echo "Running unit tests..."
@@ -78,7 +78,7 @@ testdeps-acc-tinylinux: ## Download/cache Tiny Linux acceptance test image (Alpi
 	@echo "Set LIBVIRT_TEST_ACPI_IMAGE=$(ALPINE_TINY_QCOW2) to run image-based shutdown ACC test."
 
 testacc-tofu: ## Run acceptance tests with OpenTofu
-	@TF_ACC_TERRAFORM_PATH=$$(which tofu) TF_ACC_PROVIDER_NAMESPACE=dmacvicar TF_ACC_PROVIDER_HOST=registry.terraform.io $(MAKE) testacc
+	@TF_ACC_TERRAFORM_PATH=$$(which tofu) TF_ACC_PROVIDER_NAMESPACE=karelvanhecke TF_ACC_PROVIDER_HOST=registry.terraform.io $(MAKE) testacc
 
 sweep: ## Clean up leaked test resources from failed tests
 	@echo "Running test sweepers..."
